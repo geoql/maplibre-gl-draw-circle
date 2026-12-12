@@ -63,25 +63,25 @@
     "deploy": "pnpm run build && pnpm --filter site deploy"
   },
   "dependencies": {
-    "@mapbox/geojson-extent": "^1.0.1",
+    "@mapbox/geojson-extent": "^1.2.0",
     "@mapbox/mapbox-gl-draw": "1.5.2",
-    "@turf/circle": "^7.4.0",
-    "@turf/distance": "^7.4.0",
-    "@turf/helpers": "^7.4.0"
+    "@turf/circle": "^7.5.1",
+    "@turf/distance": "^7.5.1",
+    "@turf/helpers": "^7.5.1"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
-    "@commitlint/types": "^21.2.3",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@commitlint/types": "^21.3.0",
     "@types/geojson": "^7946.0.16",
     "@types/mapbox__mapbox-gl-draw": "^1.4.9",
-    "@types/node": "^26.6.5",
+    "@types/node": "^26.6.12",
     "husky": "^9.1.7",
     "is-ci": "^4.1.0",
-    "lint-staged": "^17.6.0",
-    "typescript": "^7.0.2",
-    "vite-plus": "^1.4.0",
-    "vitest": "^5.0.5"
+    "lint-staged": "^17.7.0",
+    "typescript": "^6.0.3",
+    "vite-plus": "^1.10.0",
+    "vitest": "^5.1.2"
   },
   "devEngines": {
     "runtime": {
@@ -89,5 +89,5 @@
       "version": ">=26.x"
     }
   },
-  "packageManager": "pnpm@12.15.0+sha512.b3951d6d6ff4a9f13dc7cf56cd28d2b8eb37dbcc9c68e52e1e1191873ea9f82a017287ab50baadc5ccc494f036c67c0e47eb13608c2fa36f47711b61ea128e61"
+  "packageManager": "pnpm@12.29.0+sha512.deae9ae2928a517c74b622f46829a861265c024d8a26f0900d551a894f026951b8c3a8bfa09cccda152d354adae29fdea33667f67ad6b19c079450a5239a2871"
 }
