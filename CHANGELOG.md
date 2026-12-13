@@ -18,6 +18,13 @@
 
 
 
+## [0.1.5](https://github.com/geoql/maplibre-gl-draw-circle/compare/v0.1.4...v0.1.5) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** upgrade every dependency to its latest release ([#237](https://github.com/geoql/maplibre-gl-draw-circle/issues/237)) ([7cd7220](https://github.com/geoql/maplibre-gl-draw-circle/commit/7cd722092eb2788b7a24a8a6412d8c06d73f7b0d))
+
 ## [0.1.4](https://github.com/geoql/maplibre-gl-draw-circle/compare/v0.1.3...v0.1.4) (2026-10-28)
 
 
